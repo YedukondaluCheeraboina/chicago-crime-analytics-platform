@@ -9,14 +9,14 @@ Chicago Crime Analytics Platform.
 
 Features
 --------
-1. Loads credentials from .env
-2. Creates reusable SQLAlchemy engine
+1. Uses SQLite as the backend database
+2. Creates a reusable SQLAlchemy engine
 3. Executes SQL queries
 4. Returns Pandas DataFrames
-5. Uses Streamlit caching
+5. Uses Streamlit caching for better performance
 
 Author:
-Yedukondalu Cheeraboina
+Yedukondalu Cheeraboina(y.cheeraboina@accentur.com)
 """
 
 # ==========================================================
@@ -28,7 +28,6 @@ import streamlit as st
 
 from sqlalchemy import create_engine
 
-# from utils.database_config import get_database_url
 from .database_config import get_database_url
 
 
@@ -39,15 +38,8 @@ from .database_config import get_database_url
 DATABASE_URL = get_database_url()
 
 engine = create_engine(
-
     DATABASE_URL,
-
-    pool_pre_ping=True,
-
-    pool_recycle=3600,
-
     future=True
-
 )
 
 
@@ -56,20 +48,13 @@ engine = create_engine(
 # ==========================================================
 
 @st.cache_data(show_spinner=False)
-
 def load_data(query):
     """
-    Executes a SQL query and returns
-    the result as a Pandas DataFrame.
+    Executes a SQL query and returns the result
+    as a Pandas DataFrame.
     """
 
-    return pd.read_sql(
-
-        query,
-
-        engine
-
-    )
+    return pd.read_sql(query, engine)
 
 
 # ==========================================================
@@ -77,55 +62,35 @@ def load_data(query):
 # ==========================================================
 
 @st.cache_data(show_spinner=False)
-
 def load_crime_data():
     """
     Loads the complete crime table.
     """
 
     query = """
-
-        SELECT *
-
-        FROM crime
-
+    SELECT *
+    FROM crime
     """
 
-    return pd.read_sql(
-
-        query,
-
-        engine
-
-    )
+    return pd.read_sql(query, engine)
 
 
 # ==========================================================
-# Load Table Utility
+# Load Any Table
 # ==========================================================
 
 @st.cache_data(show_spinner=False)
-
 def load_table(table_name):
     """
-    Loads any table from the database.
+    Loads an entire table from the database.
     """
 
     query = f"""
-
-        SELECT *
-
-        FROM {table_name}
-
+    SELECT *
+    FROM {table_name}
     """
 
-    return pd.read_sql(
-
-        query,
-
-        engine
-
-    )
+    return pd.read_sql(query, engine)
 
 
 # ==========================================================
@@ -138,11 +103,9 @@ def test_connection():
     """
 
     try:
-
         with engine.connect():
-
             return True
 
-    except Exception:
-
+    except Exception as error:
+        print(error)
         return False

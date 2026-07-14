@@ -26,7 +26,7 @@ def show_developer():
             st.write(
                 """
 An end-to-end Crime Intelligence & Decision Support System
-developed using Python, Streamlit, MySQL, Pandas and Plotly.
+developed using Python, Streamlit, SQLite, Pandas and Plotly.
 
 The application provides interactive dashboards, crime analysis,
 business intelligence reports, hotspot visualization, ETL
@@ -48,7 +48,7 @@ agencies in making data-driven decisions.
 
                 st.metric(
                     "Database",
-                    "MySQL"
+                    "SQLite"
                 )
 
                 st.metric(

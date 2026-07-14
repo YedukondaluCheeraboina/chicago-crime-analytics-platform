@@ -1,23 +1,20 @@
 """
 ===============================================================================
-Project    : Chicago Crime Data Analytics
+Project    : Chicago Crime Analytics Platform
 File       : main.py
 
 Description:
 This script executes the complete Chicago Crime Analytics Pipeline.
 
 Execution Flow
-
+--------------
 1. Load Dataset
 2. Data Cleaning
 3. Feature Engineering
-4. Load Data into MySQL
+4. Load Data into SQLite
 5. Exploratory Data Analysis
 6. Statistical Analysis
-7. Create Summary Tables
-8. Create MySQL Views
-9. Generate Reports
-10. Generate Visualizations
+7. Generate SQLite Reporting Layer
 
 Author : Yedukondalu Cheeraboina(y.cheeraboina@accenture.com)
 ===============================================================================
@@ -30,96 +27,122 @@ Author : Yedukondalu Cheeraboina(y.cheeraboina@accenture.com)
 import subprocess
 import sys
 import time
+from pathlib import Path
 
 # ============================================================================
-# List of Project Modules
+# Project Configuration
+# ============================================================================
+
+PROJECT_ROOT = Path(__file__).resolve().parent
+SCRIPTS_DIR = PROJECT_ROOT / "scripts"
+
+# ============================================================================
+# Pipeline Modules
 # ============================================================================
 
 modules = [
+
     "load_data.py",
+
     "data_cleaning.py",
+
     "feature_engineering.py",
-    "load_to_mysql.py",
+
+    "load_to_sqlite.py",
+
     "exploratory_analysis.py",
+
     "statistical_analysis.py",
-    "mysql_summary_tables.py",
-    "mysql_views.py",
-    "mysql_reporting.py",
-    "mysql_visualization.py"
+
+    "database_reporting.py"
+
 ]
 
 # ============================================================================
-# Start Pipeline
+# Execute Pipeline
 # ============================================================================
 
-print("=" * 80)
-print("CHICAGO CRIME DATA ANALYTICS PIPELINE")
-print("=" * 80)
+def run_pipeline():
 
-start_time = time.time()
-
-success = True
-
-# ============================================================================
-# Execute Modules One by One
-# ============================================================================
-
-for module in modules:
-
-    print("\n" + "=" * 80)
-    print(f"Running Module : {module}")
+    print("=" * 80)
+    print("CHICAGO CRIME ANALYTICS PLATFORM")
     print("=" * 80)
 
-    result = subprocess.run(
-        [sys.executable, module],
-        cwd="scripts"
-    )
+    start_time = time.time()
 
-    if result.returncode == 0:
+    successful_modules = 0
 
-        print(f"\n{module} executed successfully.")
+    failed_module = None
+
+    # ------------------------------------------------------------------------
+
+    for module in modules:
+
+        print("\n" + "=" * 80)
+        print(f"Running Module : {module}")
+        print("=" * 80)
+
+        result = subprocess.run(
+
+            [sys.executable, module],
+
+            cwd=SCRIPTS_DIR
+
+        )
+
+        if result.returncode == 0:
+
+            successful_modules += 1
+
+            print(f"\n✓ {module} executed successfully.")
+
+        else:
+
+            failed_module = module
+
+            print(f"\n✗ Error while executing {module}")
+
+            break
+
+    # ------------------------------------------------------------------------
+
+    execution_time = time.time() - start_time
+
+    print("\n" + "=" * 80)
+    print("PIPELINE EXECUTION SUMMARY")
+    print("=" * 80)
+
+    print(f"Total Modules            : {len(modules)}")
+    print(f"Successful Modules       : {successful_modules}")
+
+    if failed_module is None:
+
+        print("Execution Status         : SUCCESS")
 
     else:
 
-        print(f"\nError while executing {module}")
+        print("Execution Status         : FAILED")
+        print(f"Failed Module            : {failed_module}")
 
-        success = False
+    print(f"Total Execution Time     : {execution_time:.2f} seconds")
 
-        break
+    print("=" * 80)
 
-# ============================================================================
-# Pipeline Summary
-# ============================================================================
+    if failed_module is None:
 
-end_time = time.time()
+        print("Chicago Crime Analytics Pipeline Completed Successfully.")
 
-execution_time = end_time - start_time
+    else:
 
-print("\n" + "=" * 80)
-print("PIPELINE EXECUTION SUMMARY")
-print("=" * 80)
+        print("Pipeline Terminated Due To Errors.")
 
-print(f"Total Modules           : {len(modules)}")
+    print("=" * 80)
 
-if success:
-    print("Execution Status        : SUCCESS")
-else:
-    print("Execution Status        : FAILED")
-
-print(f"Total Execution Time    : {execution_time:.2f} seconds")
 
 # ============================================================================
-# Final Message
+# Main
 # ============================================================================
 
-print("\n" + "=" * 80)
+if __name__ == "__main__":
 
-if success:
-
-    print("CHICAGO CRIME DATA ANALYTICS PROJECT COMPLETED SUCCESSFULLY")
-
-else:
-
-    print("PROJECT EXECUTION TERMINATED DUE TO ERRORS")
-
-print("=" * 80)
+    run_pipeline()

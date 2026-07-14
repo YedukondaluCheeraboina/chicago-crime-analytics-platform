@@ -14,7 +14,7 @@ def show_architecture():
         st.info("⚙️\n\nETL")
 
     with col3:
-        st.info("🗄\n\nMySQL")
+        st.info("🗄\n\nSQLite")
 
     with col4:
         st.info("📊\n\nAnalytics")
@@ -28,6 +28,6 @@ def show_architecture():
         """
 **Workflow**
 
-Dataset → Data Cleaning → Feature Engineering → MySQL → Interactive Dashboard
+Dataset → Data Cleaning → Feature Engineering → SQLite → Interactive Dashboard
 """
     )

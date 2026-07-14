@@ -43,7 +43,7 @@ Minimum Year : 2015 Maximum Year : 2023
     values.
 -   Missing values are below 5% for all affected columns.
 -   The dataset is suitable for cleaning, feature engineering, analysis,
-    and loading into MySQL.
+    and loading into SQLite.
 
 9. Planned Preprocessing
 
@@ -51,4 +51,4 @@ Minimum Year : 2015 Maximum Year : 2023
 -   Standardize categorical text.
 -   Handle missing values.
 -   Create Year, Month, DayOfWeek, and Hour features.
--   Load the cleaned dataset into MySQL.
+-   Load the cleaned dataset into SQLite.

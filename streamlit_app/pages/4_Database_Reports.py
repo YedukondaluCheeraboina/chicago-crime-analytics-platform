@@ -1,6 +1,6 @@
 """
 ==========================================================
-MySQL Reports
+Database Reports
 ==========================================================
 """
 
@@ -42,7 +42,7 @@ from components.reports.export import (
 
 st.set_page_config(
 
-    page_title="MySQL Reports",
+    page_title="Database Reports",
 
     page_icon="🗄️",
 

@@ -1,57 +1,59 @@
-import os
+"""
+==========================================================
+Database Configuration Utility
+==========================================================
+
+Description:
+Provides SQLite database configuration for the
+Chicago Crime Analytics Platform.
+
+Author:
+Yedukondalu Cheeraboina(y.cheeraboina@accenture.com)
+"""
+
+# ==========================================================
+# Imports
+# ==========================================================
+
 from pathlib import Path
 
-from dotenv import load_dotenv
+# ==========================================================
+# Project Root
+# ==========================================================
 
-try:
-    import streamlit as st
-except ImportError:
-    st = None
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
+# ==========================================================
+# Database Directory
+# ==========================================================
 
-# ----------------------------------------------------------
-# Load local .env (for local development)
-# ----------------------------------------------------------
+DATABASE_DIR = PROJECT_ROOT / "database"
 
-BASE_DIR = Path(__file__).resolve().parents[2]
-load_dotenv(BASE_DIR / ".env")
+DATABASE_DIR.mkdir(exist_ok=True)
 
+# ==========================================================
+# SQLite Database File
+# ==========================================================
 
-def get_env(key, default=None):
+DATABASE_PATH = DATABASE_DIR / "chicago_crime_analytics.db"
+
+# ==========================================================
+# Database Path
+# ==========================================================
+
+def get_database_path():
     """
-    Read configuration from Streamlit Secrets first,
-    then fall back to local .env.
+    Returns the SQLite database path.
     """
-
-    if st is not None:
-        try:
-            if key in st.secrets:
-                return st.secrets[key]
-        except Exception:
-            pass
-
-    return os.getenv(key, default)
+    return DATABASE_PATH
 
 
-def get_database_config():
-
-    return {
-        "host": get_env("DB_HOST"),
-        "port": int(get_env("DB_PORT", 3306)),
-        "database": get_env("DB_NAME"),
-        "user": get_env("DB_USER"),
-        "password": get_env("DB_PASSWORD"),
-        "charset": get_env("DB_CHARSET", "utf8mb4")
-    }
-
+# ==========================================================
+# SQLAlchemy URL
+# ==========================================================
 
 def get_database_url():
-
-    config = get_database_config()
-
-    return (
-        f"mysql+mysqlconnector://"
-        f"{config['user']}:{config['password']}"
-        f"@{config['host']}:{config['port']}"
-        f"/{config['database']}"
-    )
+    """
+    Returns SQLAlchemy SQLite connection URL.
+    """
+    return f"sqlite:///{DATABASE_PATH.resolve()}"

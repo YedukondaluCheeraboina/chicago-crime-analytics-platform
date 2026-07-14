@@ -40,7 +40,7 @@ def show_modules():
 
         with st.container(border=True):
 
-            st.subheader("🗄 MySQL Reports")
+            st.subheader("🗄 Database Reports")
 
             st.write("• SQL Reports")
             st.write("• Summary Views")

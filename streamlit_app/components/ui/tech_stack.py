@@ -14,7 +14,7 @@ def show_technology_stack():
             st.subheader("Backend")
 
             st.write("🐍 Python")
-            st.write("🗄 MySQL")
+            st.write("🗄 SQLite")
             st.write("⚙ SQLAlchemy")
 
     with col2:

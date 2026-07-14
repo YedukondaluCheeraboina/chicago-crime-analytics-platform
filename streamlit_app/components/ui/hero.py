@@ -27,7 +27,7 @@ def show_hero():
         """
 Monitor crime trends, analyze hotspot locations, generate business
 reports and explore interactive visualizations built using Python,
-MySQL, Pandas, Plotly and Streamlit.
+SQLite, Pandas, Plotly and Streamlit.
 """
     )
 
@@ -50,7 +50,7 @@ MySQL, Pandas, Plotly and Streamlit.
             "📑 View Reports",
             use_container_width=True
         ):
-            st.switch_page("pages/4_MySQL_Reports.py")
+            st.switch_page("pages/4_Database_Reports.py")
 
     st.write("")
 

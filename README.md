@@ -1,18 +1,28 @@
 # 🚔 Chicago Crime Analytics Platform
 
-<!-- <p align="center">
-  <img src="assets/images/logo.png" alt="Chicago Crime Analytics Platform" width="180"/>
-</p> -->
-
 <p align="center">
-An End-to-End Crime Intelligence & Business Analytics Platform built using
-🌐 Live Application
 
-🔗 Streamlit App: https://chicago-crime-analytics-platform.streamlit.app/
+**An End-to-End Crime Intelligence & Business Analytics Platform built with Python, SQLite, Streamlit and Plotly.**
 
-📂 GitHub Repository
+Analyze historical Chicago crime data through an interactive dashboard featuring ETL processing, statistical analysis, business intelligence reports, and data visualization.
 
-🔗 Source Code: https://github.com/YedukondaluCheeraboina/chicago-crime-analytics-platform
+</p>
+
+---
+
+## 🌐 Live Demo
+
+🚀 **Live Application**
+
+https://chicago-crime-analytics-platform.streamlit.app/
+
+---
+
+## 📂 GitHub Repository
+
+https://github.com/YedukondaluCheeraboina/chicago-crime-analytics-platform
+
+---
 
 # 📖 Table of Contents
 
@@ -21,14 +31,10 @@ An End-to-End Crime Intelligence & Business Analytics Platform built using
 - Dashboard Modules
 - Technology Stack
 - System Architecture
-- ETL Workflow
 - Project Structure
-- Database Design
-- Installation Guide
-- Configuration
+- Installation
 - Running the Application
-- Dashboard Walkthrough
-- Export Features
+- Dashboard Preview
 - Future Enhancements
 - Author
 - License
@@ -37,23 +43,23 @@ An End-to-End Crime Intelligence & Business Analytics Platform built using
 
 # 📌 Project Overview
 
-The **Chicago Crime Analytics Platform** is a comprehensive Business Intelligence and Crime Analytics application developed to analyze historical crime records published by the Chicago Police Department (CPD).
+The **Chicago Crime Analytics Platform** is an end-to-end data analytics application developed using the **Chicago Police Department (CPD) Crime Dataset**.
 
-The platform transforms raw crime datasets into interactive dashboards, analytical reports, statistical insights, and downloadable business reports through an end-to-end ETL and visualization pipeline.
+The platform transforms raw crime records into meaningful business insights through a complete ETL pipeline, feature engineering, statistical analysis, interactive dashboards, and downloadable reports.
 
-Unlike traditional analytical scripts, this platform provides a modern web-based interface built with **Streamlit**, allowing users to explore crime trends, identify hotspots, monitor arrest patterns, and generate professional reports through an intuitive dashboard.
+Unlike traditional data analysis notebooks, this project delivers a production-style web application built with **Streamlit**, allowing users to explore crime patterns through an intuitive interface.
 
-The project demonstrates practical implementation of:
+The application demonstrates real-world implementation of:
 
-- End-to-End ETL Pipeline
+- ETL Pipeline Development
 - Data Cleaning & Preprocessing
 - Feature Engineering
-- MySQL Data Warehouse
+- SQLite Database Integration
 - Interactive Business Dashboards
 - Statistical Analysis
 - Crime Trend Visualization
-- PDF, Excel & CSV Reporting
-- Modular Streamlit Application Architecture
+- PDF, Excel & CSV Report Generation
+- Modular Software Architecture
 
 ---
 
@@ -62,9 +68,9 @@ The project demonstrates practical implementation of:
 ## 🚔 Interactive Dashboard
 
 - Executive KPI Cards
+- Dynamic Filters
 - Crime Trend Analysis
-- Dynamic Filtering
-- Business Insights
+- Arrest Statistics
 - Interactive Visualizations
 
 ---
@@ -72,10 +78,10 @@ The project demonstrates practical implementation of:
 ## 📊 Crime Analysis
 
 - Crime Category Analysis
-- District-wise Crime Analysis
-- Community-wise Crime Analysis
-- Monthly Crime Distribution
-- Crime Hotspot Map
+- District-wise Analysis
+- Community-wise Analysis
+- Monthly Crime Trends
+- Hotspot Identification
 - Executive Insights
 - Export Reports
 
@@ -86,19 +92,18 @@ The project demonstrates practical implementation of:
 - Distribution Analysis
 - Correlation Analysis
 - Outlier Detection
-- Hourly Crime Distribution
+- Hourly Crime Analysis
 - Arrest Rate Statistics
-- Interactive Statistical Charts
+- Interactive Charts
 
 ---
 
-## 🗄 MySQL Reports
+## 🗄️ Database Reports
 
-- Yearly Crime Report
-- Crime Category Report
-- Arrest Summary Report
-- Community Report
-- Interactive Report Dashboard
+- Yearly Crime Reports
+- Crime Category Reports
+- Arrest Summary Reports
+- Interactive Reporting Dashboard
 - Export to PDF, Excel & CSV
 
 ---
@@ -107,146 +112,63 @@ The project demonstrates practical implementation of:
 
 - Project Overview
 - Technology Stack
-- Architecture
+- System Architecture
 - Module Information
 - Developer Information
 - Project Status
 
 ---
 
-# 🖥 Dashboard Modules
-
-The platform is organized into multiple interactive dashboard modules, each designed to provide specific analytical capabilities.
-
-| Module | Description |
-|---------|-------------|
-| 🏠 Dashboard | Executive overview with KPIs, yearly trends, arrest statistics and quick insights |
-| 🚔 Crime Analysis | Analyze crime categories, districts, communities, monthly trends and hotspot locations |
-| 📊 Statistical Analysis | Statistical summaries, distributions, correlations, outlier detection and hypothesis-driven insights |
-| 🗄 MySQL Reports | Business reports generated from MySQL summary tables and database views |
-| ℹ️ Project Information | Project overview, architecture, technology stack and developer information |
-
----
-
-# 📸 Dashboard Preview
-
-> **Replace the placeholders below with screenshots after deployment.**
-
-## 🏠 Dashboard
-
-```
-assets/screenshots/dashboard.png
-```
-
----
-
-## 🚔 Crime Analysis
-
-```
-assets/screenshots/crime_analysis.png
-```
-
----
-
-## 📊 Statistical Analysis
-
-```
-assets/screenshots/statistical_analysis.png
-```
-
----
-
-## 🗄 MySQL Reports
-
-```
-assets/screenshots/mysql_reports.png
-```
-
----
-
-## ℹ️ Project Information
-
-```
-assets/screenshots/project_information.png
-```
-
----
-
 # 🛠 Technology Stack
 
-## Programming Language
-
-- Python 3.13
-
-## Frontend
-
-- Streamlit
-
-## Backend
-
-- Python
-
-## Database
-
-- MySQL
-
-## Data Processing
-
-- Pandas
-- NumPy
-
-## Data Visualization
-
-- Plotly
-- Matplotlib
-
-## Statistical Analysis
-
-- SciPy
-- NumPy
-
-## Database Connectivity
-
-- SQLAlchemy
-- PyMySQL
-- MySQL Connector
-
-## Report Generation
-
-- ReportLab
-- OpenPyXL
+| Category | Technologies |
+|----------|--------------|
+| **Programming Language** | Python 3.13 |
+| **Web Framework** | Streamlit |
+| **Database** | SQLite |
+| **ORM / Database Access** | SQLAlchemy |
+| **Data Processing** | Pandas, NumPy |
+| **Data Visualization** | Plotly, Matplotlib, Seaborn |
+| **Statistical Analysis** | SciPy |
+| **Report Generation** | ReportLab, OpenPyXL |
+| **Image Processing** | Pillow |
+| **Version Control** | Git, GitHub |
+| **Development Tools** | VS Code, Jupyter Notebook |
 
 ---
 
 # 🏗 System Architecture
 
 ```text
-                    Chicago Crime Dataset
-                             │
-                             ▼
-                     Data Loading Module
-                             │
-                             ▼
-                    Data Cleaning Module
-                             │
-                             ▼
-                 Feature Engineering Module
-                             │
-                             ▼
-                    MySQL Data Warehouse
-                             │
-            ┌────────────────┼────────────────┐
-            │                │                │
-            ▼                ▼                ▼
-     Dashboard        Statistical       MySQL Reports
-      Analytics         Analysis           Module
-            │                │                │
-            └────────────────┼────────────────┘
-                             ▼
-                  Streamlit Web Application
-                             │
-                             ▼
-                     Interactive Dashboard
+                         Chicago Crime Dataset (CSV)
+                                      │
+                                      ▼
+                              Data Loading Module
+                                      │
+                                      ▼
+                             Data Cleaning Module
+                                      │
+                                      ▼
+                        Feature Engineering Module
+                                      │
+                                      ▼
+                             SQLite Database
+                                      │
+               ┌──────────────────────┼──────────────────────┐
+               │                      │                      │
+               ▼                      ▼                      ▼
+        Dashboard Module      Crime Analysis      Statistical Analysis
+               │                      │                      │
+               └──────────────────────┼──────────────────────┘
+                                      │
+                                      ▼
+                             Database Reports
+                                      │
+                                      ▼
+                         Streamlit Web Application
+                                      │
+                                      ▼
+                        Interactive Business Dashboard
 ```
 
 ---
@@ -254,91 +176,62 @@ assets/screenshots/project_information.png
 # 🔄 ETL Workflow
 
 ```text
-CSV Crime Dataset
-        │
-        ▼
-Load Raw Dataset
-        │
-        ▼
-Data Cleaning
-        │
-        ▼
-Feature Engineering
-        │
-        ▼
-Processed Dataset
-        │
-        ▼
-MySQL Database
-        │
-        ▼
-Summary Tables
-        │
-        ▼
-Database Views
-        │
-        ▼
-Interactive Dashboards
-        │
-        ▼
-PDF / Excel / CSV Reports
+Raw Crime Dataset (.csv)
+            │
+            ▼
+      Load Dataset
+            │
+            ▼
+     Data Cleaning
+            │
+            ▼
+ Feature Engineering
+            │
+            ▼
+    SQLite Database
+            │
+            ▼
+  Reporting Tables
+            │
+            ▼
+ Interactive Dashboards
+            │
+            ▼
+ PDF • Excel • CSV Reports
 ```
 
 ---
 
 # 📊 Core Functionalities
 
-✔ Interactive Dashboard
-
-✔ Dynamic Filtering
-
-✔ Business Intelligence Reports
-
-✔ Crime Trend Analysis
-
-✔ Statistical Analysis
-
-✔ MySQL Reporting
-
-✔ Interactive Visualizations
-
-✔ Hotspot Identification
-
-✔ PDF Report Generation
-
-✔ Excel Export
-
-✔ CSV Export
-
-✔ Modular Architecture
-
-✔ Responsive Streamlit UI
+- ✅ End-to-End ETL Pipeline
+- ✅ Data Cleaning & Preprocessing
+- ✅ Feature Engineering
+- ✅ SQLite Database Integration
+- ✅ Interactive Streamlit Dashboard
+- ✅ Crime Trend Analysis
+- ✅ Statistical Analysis
+- ✅ Business Intelligence Reports
+- ✅ Dynamic Filtering
+- ✅ Interactive Charts
+- ✅ PDF Report Generation
+- ✅ Excel Export
+- ✅ CSV Export
+- ✅ Modular Software Architecture
 
 ---
 
 # 📁 Project Structure
 
 ```text
-Chicago_Crime_Analytics_Platform/
-
+Chicago-Crime-Analytics-Platform/
 │
-├── app.py
-├── main.py
-├── requirements.txt
-├── README.md
-├── LICENSE
-├── .gitignore
-├── database_schema.sql
-│
-├── assets/
-│   ├── images/
-│   ├── css/
-│   ├── icons/
-│   └── screenshots/
-│
-├── cleaned_data/
+├── database/
+│   └── chicago_crime_analytics.db
 │
 ├── datasets/
+│
+├── cleaned_data/
 │
 ├── feature_engineered_data/
 │
@@ -350,63 +243,40 @@ Chicago_Crime_Analytics_Platform/
 │   ├── load_data.py
 │   ├── data_cleaning.py
 │   ├── feature_engineering.py
-│   ├── mysql_connection.py
-│   ├── load_to_mysql.py
+│   ├── load_to_sqlite.py
 │   ├── exploratory_analysis.py
 │   ├── statistical_analysis.py
-│   ├── mysql_summary_tables.py
-│   ├── mysql_views.py
-│   ├── mysql_reporting.py
-│   └── mysql_visualization.py
+│   └── sqlite_reporting.py
 │
 ├── streamlit_app/
+│   ├── app.py
+│   ├── assets/
 │   ├── components/
 │   ├── pages/
-│   ├── utils/
-│   └── app.py
+│   └── utils/
 │
-└── utils/
+├── utils/
+│
+├── main.py
+├── requirements.txt
+├── README.md
+├── LICENSE
+└── .gitignore
 ```
-
----
-
-# 🗄 Database Design
-
-The application uses **MySQL** as the primary analytical database.
-
-### Main Tables
-
-| Table | Purpose |
-|---------|----------|
-| crime | Stores cleaned crime records |
-| crime_yearly_summary | Stores yearly crime statistics |
-| crime_category_summary | Stores crime category statistics |
-| crime_community_summary | Stores community-level summaries |
-
----
-
-### Database Views
-
-| View | Description |
-|------|-------------|
-| vw_crime_yearly | Yearly crime summary |
-| vw_crime_category | Crime category report |
-| vw_arrest_summary | Arrest statistics |
-| vw_community_summary | Community crime report |
 
 ---
 
 # ⚙ Installation
 
-## Clone Repository
+## 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/chicago-crime-analytics-platform.git
+git clone https://github.com/YedukondaluCheeraboina/chicago-crime-analytics-platform.git
 ```
 
 ---
 
-## Navigate to Project
+## 2️⃣ Navigate to the Project
 
 ```bash
 cd chicago-crime-analytics-platform
@@ -414,7 +284,7 @@ cd chicago-crime-analytics-platform
 
 ---
 
-## Create Virtual Environment
+## 3️⃣ Create a Virtual Environment
 
 ### Windows
 
@@ -432,7 +302,7 @@ source venv/bin/activate
 
 ---
 
-## Install Dependencies
+## 4️⃣ Install Dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -440,123 +310,79 @@ pip install -r requirements.txt
 
 ---
 
-# 🔐 Configuration
-
-Before running the project, configure your MySQL database.
-
-Create a database:
-
-```sql
-CREATE DATABASE chicago_crime_db;
-```
-
-Run the schema:
-
-```sql
-SOURCE database_schema.sql;
-```
-
-> Database credentials will be configured through environment variables (recommended) or a local configuration file.
-
----
-
 # ▶ Running the Application
 
-## Execute ETL Pipeline
+## Execute the Complete ETL Pipeline
 
 ```bash
 python main.py
 ```
 
+This automatically performs:
+
+- Data Loading
+- Data Cleaning
+- Feature Engineering
+- SQLite Database Creation
+- Exploratory Analysis
+- Statistical Analysis
+- Reporting Table Generation
+
 ---
 
-## Launch Streamlit Dashboard
+## Launch the Streamlit Dashboard
 
 ```bash
 streamlit run streamlit_app/app.py
 ```
 
----
+The application will be available at:
 
-Open your browser:
-
-```
+```text
 http://localhost:8501
 ```
 
 ---
 
-# 📊 Dashboard Walkthrough
+# 📸 Dashboard Preview
 
 ## 🏠 Dashboard
 
-Provides a high-level overview of crime statistics.
+> Executive dashboard providing an overview of crime statistics, KPIs, yearly trends, and arrest analysis.
 
-Features:
-
-- KPI Cards
-- Crime Trends
-- Arrest Analysis
-- Executive Summary
-- Dynamic Filters
+![Dashboard](streamlit_app/assets/screenshots/dashboard.png)
 
 ---
 
 ## 🚔 Crime Analysis
 
-Provides interactive crime exploration.
+> Analyze crime patterns across categories, districts, communities, and time with interactive visualizations.
 
-Includes:
-
-- Crime Categories
-- District Analysis
-- Community Analysis
-- Monthly Distribution
-- Heatmaps
-- Business Insights
-- Export Reports
+![Crime Analysis](streamlit_app/assets/screenshots/crime_analysis.png)
 
 ---
 
 ## 📈 Statistical Analysis
 
-Supports advanced statistical exploration.
+> Explore statistical insights including distributions, correlations, outlier detection, and hourly crime patterns.
 
-Includes:
-
-- Distribution Analysis
-- Correlation Analysis
-- Outlier Detection
-- Crime Intensity
-- Statistical Charts
+![Statistical Analysis](streamlit_app/assets/screenshots/statistical_analysis.png)
 
 ---
 
-## 🗄 MySQL Reports
+## 🗄️ Database Reports
 
-Business reporting module.
+> Generate business-ready reports with export support for PDF, Excel, and CSV.
 
-Includes:
-
-- Yearly Report
-- Category Report
-- Arrest Report
-- Community Report
-- Export Center
+![Database Reports](streamlit_app/assets/screenshots/database_reports.png)
 
 ---
 
-## ℹ Project Information
+## ℹ️ Project Information
 
-Project documentation dashboard.
+> View project architecture, technology stack, workflow, and developer information.
 
-Includes:
-
-- Project Overview
-- Architecture
-- Technology Stack
-- Modules
-- Developer Information
+![Project Information](streamlit_app/assets/screenshots/project_information.png)
 
 ---
 
@@ -567,13 +393,13 @@ The platform supports exporting analytical reports in multiple formats for busin
 | Format | Supported |
 |---------|-----------|
 | 📄 CSV | ✅ |
-| 📗 Excel (.xlsx) | ✅ |
+| 📊 Excel (.xlsx) | ✅ |
 | 📕 PDF Report | ✅ |
 
-Export functionality is available in:
+Available in:
 
 - Crime Analysis
-- MySQL Reports
+- Database Reports
 
 ---
 
@@ -581,35 +407,38 @@ Export functionality is available in:
 
 The platform provides valuable analytical insights, including:
 
-- Identification of high-crime districts
-- Community-wise crime distribution
-- Monthly crime trends
-- Crime category analysis
+- Crime trend analysis across multiple years
+- Crime category distribution
 - Arrest rate monitoring
-- Hotspot identification
+- Community-wise crime analysis
+- District-wise crime analysis
+- Monthly and hourly crime patterns
 - Executive KPI reporting
-- Statistical summaries
 - Interactive business dashboards
+- Statistical summaries
+- Downloadable analytical reports
 
-These insights assist in understanding crime patterns and support data-driven decision making.
+These insights help users identify crime patterns and support data-driven decision-making.
 
 ---
 
 # 🚀 Future Enhancements
 
-The platform is designed with modularity and scalability in mind. Future enhancements may include:
+The project has been designed with scalability and modularity in mind.
 
-- AI-based Crime Prediction
-- Machine Learning Models
-- Real-time Crime Data Streaming
-- REST API Integration
-- User Authentication & Role-Based Access
-- Interactive GIS Crime Maps
-- Automated Email Reports
-- Cloud Deployment (Azure / AWS / Render)
-- Docker Containerization
-- CI/CD Pipeline
-- Unit & Integration Testing
+Future improvements may include:
+
+- 🤖 AI-based Crime Prediction
+- 🧠 Machine Learning Models
+- 🌍 Interactive GIS Crime Maps
+- 🔴 Real-Time Crime Data Streaming
+- 🔐 User Authentication & Role-Based Access
+- 🌐 REST API Integration
+- 📧 Automated Email Reports
+- ☁️ Cloud Deployment (Azure / AWS)
+- 🐳 Docker Containerization
+- ⚙️ CI/CD Pipeline
+- ✅ Unit & Integration Testing
 
 ---
 
@@ -621,106 +450,87 @@ This project demonstrates practical experience in:
 - ETL Pipeline Development
 - Data Cleaning & Preprocessing
 - Feature Engineering
-- MySQL Database Design
-- SQL Reporting
+- SQLite Database Design
+- SQL Querying
 - Streamlit Application Development
 - Interactive Dashboard Design
 - Statistical Analysis
 - Data Visualization
-- Report Generation
+- Business Intelligence Reporting
+- PDF, Excel & CSV Report Generation
 - Modular Software Architecture
-- Business Intelligence Development
+- Git & GitHub Workflow
 
 ---
 
 # 🤝 Contributing
 
-Contributions are welcome.
+Contributions are welcome!
 
-If you'd like to improve the project:
+If you'd like to improve this project:
 
 1. Fork the repository
-2. Create a new feature branch
+2. Create a feature branch
 3. Commit your changes
-4. Push the branch
+4. Push your branch
 5. Open a Pull Request
 
-Please ensure that code follows the existing project structure and coding conventions.
+Please ensure your code follows the existing project structure and coding standards.
 
+---
+
+# 👨‍💻 Author
+
+## **Yedukondalu Cheeraboina**
+
+**Software Developer | Python | SQLite | Streamlit | Data Analytics**
+
+---
+
+### 📫 Connect with Me
+
+🚀 **Live Demo:**  
+https://chicago-crime-analytics-platform.streamlit.app/
+
+📂 **GitHub Repository:**  
+https://github.com/YedukondaluCheeraboina/chicago-crime-analytics-platform
+
+💼 **LinkedIn:**  
+https://www.linkedin.com/in/yedukondalucheeraboina/
 ---
 
 # 📄 License
 
 This project is licensed under the **MIT License**.
 
-See the `LICENSE` file for complete details.
-
----
-
-# 👨‍💻 Author
-
-**Yedukondalu Cheeraboina**
-
-Software Developer | Python | SQL | Streamlit | MySQL | Data Analytics
-
----
-
-## Connect
-
-- GitHub: https://github.com/YedukondaluCheeraboina
-- LinkedIn: https://www.linkedin.com/in/yedukondalucheeraboina/
+See the **LICENSE** file for more details.
 
 ---
 
 # ⭐ Support
 
-If you found this project useful:
+If you found this project useful, please consider:
 
-- ⭐ Star the repository
-- 🍴 Fork the project
-- 🛠 Suggest improvements
-- 🐞 Report issues
+⭐ Starring the repository
 
-Your support is greatly appreciated.
+🍴 Forking the project
 
----
+🐞 Reporting issues
 
-## 📸 Project Gallery
+💡 Suggesting improvements
 
-### 🏠 Dashboard
-
-![Dashboard](assets/screenshots/dashboard.png)
+Your support helps improve the project and motivates future development.
 
 ---
-
-### 📊 Crime Analysis
-
-![Crime Analysis](assets/screenshots/crime_analysis.png)
-
----
-
-### 📈 Statistical Analysis
-
-![Statistical Analysis](assets/screenshots/statistical_analysis.png)
-
----
-
-### 🗄️ MySQL Reports
-
-![MySQL Reports](assets/screenshots/mysql_reports.png)
-
----
-
-### 👨‍💻 Project Information
-
-![Project Information](assets/screenshots/project_information.png)
 
 <p align="center">
 
-**🚔 Chicago Crime Analytics Platform**
+# 🚔 Chicago Crime Analytics Platform
 
-*Empowering Crime Intelligence through Data Analytics and Interactive Business Dashboards.*
+### Transforming Crime Data into Actionable Business Intelligence
 
-Version **1.0**
+**Built with ❤️ using Python, SQLite, Streamlit, Plotly & SQLAlchemy**
+
+**Version 2.0**
 
 </p>

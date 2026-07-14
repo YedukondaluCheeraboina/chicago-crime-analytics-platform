@@ -1,6 +1,6 @@
 """
 ==========================================================
-MySQL Reports PDF Export
+Database Reports PDF Export
 ==========================================================
 """
 
@@ -62,7 +62,7 @@ def space(height=12):
 # PDF Generator
 # ==========================================================
 
-def create_mysql_report_pdf(
+def create_sqlite_report_pdf(
 
     yearly_df,
 
@@ -106,7 +106,7 @@ def create_mysql_report_pdf(
 
             "<font size=13>"
 
-            "MySQL Reports"
+            "Database Reports"
 
             "</font>",
 

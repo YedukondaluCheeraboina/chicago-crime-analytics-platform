@@ -1,6 +1,6 @@
 """
 ==========================================================
-MySQL Reports Export Center
+Database Reports Export Center
 ==========================================================
 """
 
@@ -9,7 +9,7 @@ import pandas as pd
 import streamlit as st
 
 from components.reports.pdf_export import (
-    create_mysql_report_pdf,
+    create_sqlite_report_pdf,
 )
 
 
@@ -39,7 +39,7 @@ def _excel_bytes(df):
 
         df.to_excel(
             writer,
-            sheet_name="MySQL Report",
+            sheet_name="SQLite Report",
             index=False,
         )
 
@@ -69,14 +69,14 @@ def show_export_center(
     st.subheader("📤 Export Center")
 
     st.caption(
-        "Download the selected MySQL report in multiple formats."
+        "Download the selected SQLite report in multiple formats."
     )
 
     csv_data = _csv_bytes(report_df)
 
     excel_data = _excel_bytes(report_df)
 
-    pdf_data = create_mysql_report_pdf(
+    pdf_data = create_sqlite_report_pdf(
 
         yearly_df,
 
@@ -130,7 +130,7 @@ def show_export_center(
 
             data=pdf_data,
 
-            file_name="mysql_reports.pdf",
+            file_name="sqlite_reports.pdf",
 
             mime="application/pdf",
 

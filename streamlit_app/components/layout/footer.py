@@ -26,7 +26,7 @@ def show_footer():
         Business Intelligence Platform<br><br>
 
         Built using
-        <b>Python • MySQL • Streamlit • Plotly</b><br><br>
+        <b>Python • SQLite • Streamlit • Plotly</b><br><br>
 
         Version 1.0<br>
 

@@ -1,6 +1,6 @@
 """
 ==========================================================
-MySQL Reports Header
+Database Reports Header
 ==========================================================
 Project : Chicago Crime Analytics
 ==========================================================
@@ -11,14 +11,14 @@ import streamlit as st
 
 def show_reports_header():
     """
-    Display the header section for the MySQL Reports page.
+    Display the header section for the Database Reports page.
     """
 
-    st.title("🗄️ MySQL Reports")
+    st.title("🗄️ Database Reports")
 
     st.caption(
         "Execute predefined SQL reports and explore crime statistics "
-        "directly from the MySQL database."
+        "directly from the Sqllite database."
     )
 
     st.divider()
@@ -34,7 +34,7 @@ def show_reports_header():
     with col2:
         st.success(
             "⚡ **Live Database**\n\n"
-            "Connected to MySQL."
+            "Connected to SQLlite."
         )
 
     with col3:

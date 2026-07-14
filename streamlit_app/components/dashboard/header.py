@@ -37,6 +37,6 @@ def show_dashboard_header(metrics):
         st.success("🟢 **Status**\n\nOperational")
 
     with c4:
-        st.info("🗄 **Source**\n\nMySQL Database")
+        st.info("🗄 **Source**\n\nSQLite Database")
 
     st.divider()
