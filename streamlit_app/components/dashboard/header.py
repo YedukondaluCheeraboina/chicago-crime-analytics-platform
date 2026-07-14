@@ -6,11 +6,14 @@ Dashboard Header
 
 import streamlit as st
 from datetime import datetime
+from zoneinfo import ZoneInfo
 
 
 def show_dashboard_header(metrics):
 
-    current_time = datetime.now().strftime("%d %b %Y • %I:%M %p")
+    current_time = datetime.now(
+        ZoneInfo("Asia/Kolkata")
+    ).strftime("%d %b %Y • %I:%M %p")
 
     st.markdown(
         """
