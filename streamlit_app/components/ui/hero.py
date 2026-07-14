@@ -1,10 +1,13 @@
 import streamlit as st
 from datetime import datetime
+from zoneinfo import ZoneInfo
+
 
 
 def show_hero():
 
-    hour = datetime.now().hour
+    india_time = datetime.now(ZoneInfo("Asia/Kolkata"))
+    hour = india_time.hour
 
     if hour < 12:
         greeting = "🌅 Good Morning"
