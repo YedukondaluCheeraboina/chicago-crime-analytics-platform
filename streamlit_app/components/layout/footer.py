@@ -6,6 +6,12 @@ Reusable Footer
 
 import streamlit as st
 from datetime import datetime
+from zoneinfo import ZoneInfo
+
+INDIA_TZ = ZoneInfo("Asia/Kolkata")
+
+def get_current_time():
+    return datetime.now(INDIA_TZ)
 
 
 def show_footer():
@@ -31,7 +37,7 @@ def show_footer():
         Version 1.0<br>
 
         Generated on
-        {datetime.now().strftime("%d %B %Y, %I:%M %p")}
+        {datetime.now(ZoneInfo("Asia/Kolkata")).strftime("%d %B %Y, %I:%M %p")}
 
         </div>
         """,
